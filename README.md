@@ -1,5 +1,4 @@
 # Orchestra Ventures
-Startup directory
 
 ### Bio
 Orchestra Ventures is an AI-native venture firm
@@ -23,11 +22,13 @@ My entrepreneurial spirit is immeasurably excited about Artificial Intelligence.
 
 Walt Disney had goals well beyond the amusement parks he left behind. His storytelling and world-building capabilities shown through his films serve as some of the most impressive shit any human has been able to accomplish, innovating far ahead of his time.
 
-### JOIN US;
+### JOIN US
 We are looking to partner with startup founders known for, and devoted to embedding craft into their business practices and products. We are interested in innovating at the frontier of ever-changing industries.
 
 ### TLDR;
 We are a team of Product people, focused on excellent Design and Engineering.
+
+### STARTUP DIRECTORY
 
 - # Orchestra
 
