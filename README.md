@@ -1,6 +1,34 @@
 # Orchestra Ventures
 Startup directory
 
+### Bio
+Orchestra Ventures is an AI-native venture firm
+
+In a world where one person has various interests and unlimited agency, via (agents)...
+
+Can we expect most driven individuals to own and run multiple businesses? Businesses that operate mostly autonomously, via custom automation?
+
+There are things that should exist. And in our capitalistic society, a profitable business, typically serving its mission through what it offers, is usually the most promising way to realize an intended outcome. 
+
+### Founder, Christopher Horton
+In only the last few days, I've realized that Orchestra Ventures is my ultimate painting (Think Picasso, Da vinci, Van Gogh)
+
+As if there's an art to building succesful companies, think (Paul Graham and Steve Jobs)
+
+We hope to attract and empower this artisanal breed of entrepreneurs. The distance between today and "AGI" is a network of excellent entrepreneurs.
+
+To bring to life the world I imagine is possible, I'm building Orchestra Ventures.
+
+My entrepreneurial spirit is immeasurably excited about Artificial Intelligence.
+
+Walt Disney had goals well beyond the amusement parks he left behind. His storytelling and world-building capabilities shown through his films serve as some of the most impressive shit any human has been able to accomplish, innovating far ahead of his time.
+
+###JOIN US;
+We are looking to partner with startup founders known for, and devoted to embedding craft into their business practices and products. We are interested in innovating at the frontier of ever-changing industries.
+
+###TLDR;
+We are a team of Product people, focused on excellent Design and Engineering.
+
 - # Orchestra
 
   Autonomous DJ Software
