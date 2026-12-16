@@ -28,13 +28,13 @@ We are looking to partner with startup founders known for, and devoted to embedd
 ### TLDR;
 We are a team of Product people, focused on excellent Design and Engineering.
 
-### Startup Directory
+# Startup Directory
 
-- # Orchestra
+- ### Orchestra
 
   Autonomous DJ Software
 
-- # Art OS
+- ## Art OS
   
   Open-source for work.
 
