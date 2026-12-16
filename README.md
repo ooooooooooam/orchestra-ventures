@@ -30,7 +30,7 @@ We are a team of Product people, focused on excellent Design and Engineering.
 
 # Startup Directory
 
-- ### Orchestra
+- ## Orchestra
 
   Autonomous DJ Software
 
@@ -38,46 +38,46 @@ We are a team of Product people, focused on excellent Design and Engineering.
   
   Open-source for work.
 
-- # Generative Garments
+- ## Generative Garments
 
   Vending machines that make clothes from drawings.
 
-- # Jurassic
+- ## Jurassic
 
   TikTok shop for 3d-printed items.
 
-- # Basquiat
+- ## Basquiat
 
   Electronic vehicles.
 
-- # Psychopath Pictures
+- ## Psychopath Pictures
 
   AI films and movie theatres.
 
-- # Abstract Architecture
+- ## Abstract Architecture
 
   Concrete printed 
 
-- # Hoop Robotics
+- ## Hoop Robotics
 
   Autonomous sports training devices.
 
-- # Oasis
+- ## Oasis
 
   Automation design simulation software.
 
-- # V0
+- ## V0
 
   Kitchen automation.
 
-- # Autonomous Farms
+- ## Autonomous Farms
 
   Agriculture robots.
 
-- # AGI University
+- ## AGI University
 
   Interactive educational courses for any topic.
 
-- # Carbon Dioxide
+- ## Carbon Dioxide
 
   Private drone fleets for restaurants.
