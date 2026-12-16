@@ -5,12 +5,14 @@ Orchestra Ventures is an AI-native venture firm
 ### Thesis
 In a world where one person has various interests and unlimited agency, via (agents)...
 
-Can we expect most driven individuals to own and run multiple businesses? Businesses that operate mostly autonomously, via custom automation?
+Are we to expect that the driven individual is to own and run multiple businesses? When businesses can operate mostly autonomously, via custom automation?
 
-There are things that should exist. And in our capitalistic society, a profitable business, typically serving its mission through what it offers, is usually the most promising way to realize an intended outcome. 
+There are things that should exist. And in our capitalistic society, through a profitable business, is usually the most promising way to realize societal outcomes. 
+
+We are doubling down on our belief in mission-driven startups and teams. And honing in on our excitement about technology, leveraging today's frontier AI to rapidly expedite the execution of company building.
 
 ### Founder, Christopher Horton
-In only the last few days, I've realized that Orchestra Ventures is my ultimate painting (Think Picasso, Da vinci, Van Gogh)
+"In only the last few days, I've realized that Orchestra Ventures is my ultimate painting (Think Picasso, Da vinci, Van Gogh)
 
 As if there's an art to building succesful companies, think (Paul Graham and Steve Jobs)
 
@@ -20,7 +22,7 @@ To bring to life the world I imagine is possible, I'm building Orchestra Venture
 
 My entrepreneurial spirit is immeasurably excited about Artificial Intelligence.
 
-Walt Disney had goals well beyond the amusement parks he left behind. His storytelling and world-building capabilities shown through his films serve as some of the most impressive shit any human has been able to accomplish, innovating far ahead of his time.
+Walt Disney had goals well beyond the amusement parks he left behind."
 
 ### Join Us
 We are looking to partner with startup founders known for, and devoted to embedding craft into their business practices and products. We are interested in innovating at the frontier of ever-changing industries.
