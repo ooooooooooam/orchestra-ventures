@@ -179,7 +179,7 @@ We are a team of Product people, focused on excellent Design and Engineering.
   Humanoid robots.
 
 - ## Chakra
-  <img src="https://i.imgur.com/nJ9TxbA.png" alt="Project Logo" width="200" />
+  <img src="https://i.imgur.com/6prSEE4.png" alt="Project Logo" width="200" />
   
   [https://orchestra.dj/chakra](https://orchestra.dj/chakra)
 
