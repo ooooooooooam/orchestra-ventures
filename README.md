@@ -164,7 +164,7 @@ We are a team of Product people, focused on excellent Design and Engineering.
 
   A consumer cannabis brand.
 
-  - ## The Portfolio Estates
+- ## The Portfolio Estates
   <img src="https://i.imgur.com/nJ9TxbA.png" alt="Project Logo" width="200" />
   
   [https://orchestra.dj/portfolio](https://orchestra.dj/portfolio)
