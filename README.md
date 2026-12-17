@@ -69,27 +69,37 @@ We are a team of Product people, focused on excellent Design and Engineering.
 
 - ## Psychopath Pictures
   <img src="https://ov-drafts.vercel.app/logos/psychopath-pictures.png" alt="Project Logo" width="200" />
+  
+  <img src="https://ov-drafts.vercel.app/logos/psychopath-pictures.png" alt="Project Logo" width="200" />
 
   [https://orchestra.dj/psychopath-pictures](https://orchestra.dj/psychopath-pictures)
 
   AI films and movie theatres.
 
 - ## Abstract Architecture
+  <img src="https://ov-drafts.vercel.app/logos/abstract-architecture.png" alt="Project Logo" width="200" />
+  
   [https://orchestra.dj/abstract-architecture](https://orchestra.dj/abstract-architecture)
 
   A concrete printing company. Order complex structures.
 
 - ## Hoop Robotics
+  <img src="https://ov-drafts.vercel.app/logos/hoop-robotics.png" alt="Project Logo" width="200" />
+  
   [https://orchestra.dj/hoop-robotics](https://orchestra.dj/hoop-robotics)
 
   Autonomous sports training devices.
 
 - ## Oasis
+  <img src="https://ov-drafts.vercel.app/logos/oasis.png" alt="Project Logo" width="200" />
+  
   [https://orchestra.dj/oasis](https://orchestra.dj/oasis)
 
   Automation design simulation software.
 
 - ## V0
+  <img src="https://ov-drafts.vercel.app/logos/v0.png" alt="Project Logo" width="200" />
+  
   [https://orchestra.dj/v0](https://orchestra.dj/v0)
 
   Your favorite food company. Order food via drone delivery anywhere, at anytime. Kitchen automation. Autonomous restaurants, food trucks, and snacks.
@@ -103,16 +113,22 @@ We are a team of Product people, focused on excellent Design and Engineering.
     Autonomous food.
 
 - ## Autonomous Farms
+  <img src="https://ov-drafts.vercel.app/logos/autonomous-farms.png" alt="Project Logo" width="200" />
+  
   [https://orchestra.dj/autonomous-farms](https://orchestra.dj/autonomous-farms)
 
   Agriculture robots.
 
 - ## AGI University
+  <img src="https://ov-drafts.vercel.app/logos/agi-university.png" alt="Project Logo" width="200" />
+  
   [https://orchestra.dj/agi-university](https://orchestra.dj/agi-university)
 
   Interactive educational courses for any topic.
 
 - ## Carbon Dioxide
+  <img src="https://ov-drafts.vercel.app/logos/carbon-dioxide.png" alt="Project Logo" width="200" />
+  
   [https://orchestra.dj/co2](https://orchestra.dj/co2)
 
   Private drone fleets for restaurants.
