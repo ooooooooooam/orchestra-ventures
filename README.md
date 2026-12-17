@@ -39,7 +39,7 @@ We are a team of Product people, focused on excellent Design and Engineering.
 # Startup Directory
 
 - ## Orchestra
-  <img src="https://ov-drafts.vercel.app/logos/orchestra.png" alt="Project Logo" width="200" />
+  <img src="https://i.imgur.com/GHc1zgE.png" alt="Project Logo" width="200" />
 
   [https://orchestra.dj](https://orchestra.dj)
 
