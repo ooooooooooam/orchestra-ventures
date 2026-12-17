@@ -140,27 +140,27 @@ We are a team of Product people, focused on excellent Design and Engineering.
 - ## Acreage Gyms
   <img src="https://i.imgur.com/10XnBrT.png" alt="Project Logo" width="200" />
   
-  [https://orchestra.dj/co2](https://orchestra.dj/co2)
+  [https://orchestra.dj/acreage](https://orchestra.dj/acreage)
 
   Indoor/outdoor gyms and parks, sports leagues for all ages.
 
 - ## The Portfolio Estates
   <img src="https://i.imgur.com/nJ9TxbA.png" alt="Project Logo" width="200" />
   
-  [https://orchestra.dj/co2](https://orchestra.dj/co2)
+  [https://orchestra.dj/portfolio](https://orchestra.dj/portfolio)
 
   A luxury hotel and apartment franchise.
 
 - ## Schizo
   <img src="https://i.imgur.com/UkorSr0.png" alt="Project Logo" width="200" />
   
-  [https://orchestra.dj/co2](https://orchestra.dj/co2)
+  [https://orchestra.dj/schizo](https://orchestra.dj/schizo)
 
   Robotaxi fleet for SoCal.
 
 - ## Medicinal Labs
   <img src="https://i.imgur.com/7i3kYVD.jpeg" alt="Project Logo" width="200" />
   
-  [https://orchestra.dj/co2](https://orchestra.dj/co2)
+  [https://orchestra.dj/medicinal-labs](https://orchestra.dj/medicinal-labs)
 
   A consumer cannabis brand.
