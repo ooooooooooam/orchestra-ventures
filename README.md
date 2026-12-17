@@ -150,13 +150,6 @@ We are a team of Product people, focused on excellent Design and Engineering.
 
   Indoor/outdoor gyms and parks, sports leagues for all ages.
 
-- ## The Portfolio Estates
-  <img src="https://i.imgur.com/nJ9TxbA.png" alt="Project Logo" width="200" />
-  
-  [https://orchestra.dj/portfolio](https://orchestra.dj/portfolio)
-
-  A luxury hotel and apartment franchise.
-
 - ## Schizo
   <img src="https://i.imgur.com/UkorSr0.png" alt="Project Logo" width="200" />
   
@@ -170,3 +163,10 @@ We are a team of Product people, focused on excellent Design and Engineering.
   [https://orchestra.dj/medicinal-labs](https://orchestra.dj/medicinal-labs)
 
   A consumer cannabis brand.
+
+  - ## The Portfolio Estates
+  <img src="https://i.imgur.com/nJ9TxbA.png" alt="Project Logo" width="200" />
+  
+  [https://orchestra.dj/portfolio](https://orchestra.dj/portfolio)
+
+  A luxury hotel and apartment franchise.
