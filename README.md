@@ -170,3 +170,17 @@ We are a team of Product people, focused on excellent Design and Engineering.
   [https://orchestra.dj/portfolio](https://orchestra.dj/portfolio)
 
   A luxury hotel and apartment franchise.
+
+- ## Employee Robotics
+  <img src="https://i.imgur.com/nJ9TxbA.png" alt="Project Logo" width="200" />
+  
+  [https://orchestra.dj/employee](https://orchestra.dj/employee)
+
+  Humanoid robots.
+
+- ## Chakra
+  <img src="https://i.imgur.com/nJ9TxbA.png" alt="Project Logo" width="200" />
+  
+  [https://orchestra.dj/chakra](https://orchestra.dj/chakra)
+
+  A social media platform for writers.
