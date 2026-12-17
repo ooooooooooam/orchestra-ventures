@@ -33,43 +33,52 @@ We are a team of Product people, focused on excellent Design and Engineering.
 # Startup Directory
 
 - ## Orchestra
-  [Orchestra](https://orchestra.dj)
+  [https://orchestra.dj](https://orchestra.dj)
 
   Autonomous DJ Software
 
 - ## Art OS
+  [https://orchestra.dj/art-os](https://orchestra.dj/art-os)
   
   Open-source for work.
 
 - ## Generative Garments
+  [https://orchestra.dj/generative-garments](https://orchestra.dj/generative-garments)
 
   Vending machines that make clothes from drawings.
 
 - ## Jurassic
+  [https://orchestra.dj/jurassic](https://orchestra.dj/jurassic)
 
   TikTok shop for 3d-printed items.
 
 - ## Basquiat
+  [https://orchestra.dj/basquiat](https://orchestra.dj/basquiat)
 
   Electronic vehicles.
 
 - ## Psychopath Pictures
+  [https://orchestra.dj/psychopath-pictures](https://orchestra.dj/psychopath-pictures)
 
   AI films and movie theatres.
 
 - ## Abstract Architecture
+  [https://orchestra.dj/abstract-architecture](https://orchestra.dj/abstract-architecture)
 
   A concrete printing company. Order complex structures.
 
 - ## Hoop Robotics
+  [https://orchestra.dj/hoop-robotics](https://orchestra.dj/hoop-robotics)
 
   Autonomous sports training devices.
 
 - ## Oasis
+  [https://orchestra.dj/oasis](https://orchestra.dj/oasis)
 
   Automation design simulation software.
 
 - ## V0
+  [https://orchestra.dj/v0](https://orchestra.dj/v0)
 
   Your favorite food company. Order food via drone delivery anywhere, at anytime. Kitchen automation. Autonomous restaurants, food trucks, and snacks.
 
@@ -82,14 +91,17 @@ We are a team of Product people, focused on excellent Design and Engineering.
     Autonomous food.
 
 - ## Autonomous Farms
+  [https://orchestra.dj/autonomous-farms](https://orchestra.dj/autonomous-farms)
 
   Agriculture robots.
 
 - ## AGI University
+  [https://orchestra.dj/agi-university](https://orchestra.dj/agi-university)
 
   Interactive educational courses for any topic.
 
 - ## Carbon Dioxide
+  [https://orchestra.dj/co2](https://orchestra.dj/co2)
 
   Private drone fleets for restaurants.
 
