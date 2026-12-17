@@ -1,6 +1,5 @@
 # Orchestra Ventures
 
-![Logo](https://ov-drafts.vercel.app/ov-logo-white.png)
 <img src="https://ov-drafts.vercel.app/ov-logo-white.png" alt="Project Logo" width="200" />
 
 Orchestra Ventures is an AI-native venture firm
@@ -37,19 +36,19 @@ We are a team of Product people, focused on excellent Design and Engineering.
 
 - ## Orchestra
   [https://orchestra.dj](https://orchestra.dj)
-  ![Logo](https://ov-drafts.vercel.app/logos/orchestra.png)
+  <img src="https://ov-drafts.vercel.app/logos/orchestra.png" alt="Project Logo" width="200" />
 
   Autonomous DJ Software
 
 - ## Art OS
   [https://orchestra.dj/art-os](https://orchestra.dj/art-os)
-  ![Logo](https://ov-drafts.vercel.app/logos/art-os.png)
+  <img src="https://ov-drafts.vercel.app/logos/art-os.png" alt="Project Logo" width="200" />
   
   Open-source for work.
 
 - ## Generative Garments
   [https://orchestra.dj/generative-garments](https://orchestra.dj/generative-garments)
-  ![Logo](https://ov-drafts.vercel.app/logos/generative-garments.png)
+  <img src="https://ov-drafts.vercel.app/logos/generative-garments.png" alt="Project Logo" width="200" />
 
   Vending machines that make clothes from drawings.
 
