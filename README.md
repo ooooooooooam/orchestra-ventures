@@ -69,8 +69,6 @@ We are a team of Product people, focused on excellent Design and Engineering.
 
 - ## Psychopath Pictures
   <img src="https://ov-drafts.vercel.app/logos/psychopath-pictures.png" alt="Project Logo" width="200" />
-  
-  <img src="https://ov-drafts.vercel.app/logos/psychopath-pictures.png" alt="Project Logo" width="200" />
 
   [https://orchestra.dj/psychopath-pictures](https://orchestra.dj/psychopath-pictures)
 
