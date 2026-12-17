@@ -1,6 +1,6 @@
 # Orchestra Ventures
 
-![Logo]([https://example.com](https://ov-drafts.vercel.app/ov-logo-white.png))
+![Logo](https://ov-drafts.vercel.app/ov-logo-white.png)
 
 Orchestra Ventures is an AI-native venture firm
 
