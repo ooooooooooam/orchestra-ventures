@@ -109,10 +109,16 @@ We are a team of Product people, focused on excellent Design and Engineering.
   Your favorite food company. Order food via drone delivery anywhere, at anytime. Kitchen automation. Autonomous restaurants, food trucks, and snacks.
 
   - ### HORRIBLE AWFUL DOOKIE TRASH PIZZA
+    <img src="https://imgur.com/1d07981d-7f3b-4269-9bc8-a65c665faa11" alt="Project Logo" width="200" />
+  
+    [https://orchestra.dj/dookie](https://orchestra.dj/dookie)
  
     Autonomous pizza.
 
   - ### GET FAT DINER
+    <img src="https://i.imgur.com/jC7nzne.jpeg" alt="Project Logo" width="200" />
+  
+    [https://orchestra.dj/fat](https://orchestra.dj/fat)
  
     Autonomous food.
 
