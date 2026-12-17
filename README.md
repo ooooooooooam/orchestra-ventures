@@ -36,16 +36,19 @@ We are a team of Product people, focused on excellent Design and Engineering.
 
 - ## Orchestra
   [https://orchestra.dj](https://orchestra.dj)
+  ![Logo](https://ov-drafts.vercel.app/logos/orchestra.png)
 
   Autonomous DJ Software
 
 - ## Art OS
   [https://orchestra.dj/art-os](https://orchestra.dj/art-os)
+  ![Logo](https://ov-drafts.vercel.app/logos/art-os.png)
   
   Open-source for work.
 
 - ## Generative Garments
   [https://orchestra.dj/generative-garments](https://orchestra.dj/generative-garments)
+  ![Logo](https://ov-drafts.vercel.app/logos/generative-garments.png)
 
   Vending machines that make clothes from drawings.
 
