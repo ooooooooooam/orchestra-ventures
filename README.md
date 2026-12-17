@@ -46,7 +46,7 @@ We are a team of Product people, focused on excellent Design and Engineering.
   Autonomous DJ Software
 
 - ## Art OS
-  <img src="https://ov-drafts.vercel.app/logos/art-os.png" alt="Project Logo" width="200" />
+  <img src="https://i.imgur.com/GMMEYKj.png" alt="Project Logo" width="200" />
 
   [https://orchestra.dj/art-os](https://orchestra.dj/art-os)
   
