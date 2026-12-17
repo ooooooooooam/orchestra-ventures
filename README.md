@@ -1,4 +1,4 @@
-<img src="https://ov-drafts.vercel.app/ov-logo-white.png" alt="Project Logo" width="200" />
+<img src="https://ov-drafts.vercel.app/ov-logo-white.png" alt="Project Logo" width="350" />
 
 Orchestra Ventures is an AI-native venture firm
 
@@ -54,16 +54,22 @@ We are a team of Product people, focused on excellent Design and Engineering.
   Vending machines that make clothes from drawings.
 
 - ## Jurassic
+  <img src="https://ov-drafts.vercel.app/logos/jurassic.png" alt="Project Logo" width="200" />
+  
   [https://orchestra.dj/jurassic](https://orchestra.dj/jurassic)
 
   TikTok shop for 3d-printed items.
 
 - ## Basquiat
+  <img src="https://ov-drafts.vercel.app/logos/basquiat.png" alt="Project Logo" width="200" />
+  
   [https://orchestra.dj/basquiat](https://orchestra.dj/basquiat)
 
   Electronic vehicles.
 
 - ## Psychopath Pictures
+  <img src="https://ov-drafts.vercel.app/logos/psychopath-pictures.png" alt="Project Logo" width="200" />
+
   [https://orchestra.dj/psychopath-pictures](https://orchestra.dj/psychopath-pictures)
 
   AI films and movie theatres.
