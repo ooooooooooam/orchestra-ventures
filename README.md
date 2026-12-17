@@ -94,6 +94,8 @@ We are a team of Product people, focused on excellent Design and Engineering.
 
 - ## Acreage Gyms
 
+  Indoor/outdoor gyms and parks, sports leagues for all ages.
+
 - ## The Portfolio Estates
 
   A luxury hotel and apartment franchise.
@@ -104,4 +106,4 @@ We are a team of Product people, focused on excellent Design and Engineering.
 
 - ## Medicinal Labs
 
-  The consumer cannabis brand.
+  A consumer cannabis brand.
