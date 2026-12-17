@@ -71,7 +71,7 @@ We are a team of Product people, focused on excellent Design and Engineering.
   
   [https://orchestra.dj/basquiat](https://orchestra.dj/basquiat)
 
-  Electronic vehicles.
+  Electric vehicles.
 
 - ## Psychopath Pictures
   <img src="https://ov-drafts.vercel.app/logos/psychopath-pictures.png" alt="Project Logo" width="200" />
