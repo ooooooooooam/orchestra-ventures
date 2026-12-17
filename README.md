@@ -138,17 +138,29 @@ We are a team of Product people, focused on excellent Design and Engineering.
   Private drone fleets for restaurants.
 
 - ## Acreage Gyms
+  <img src="https://i.imgur.com/10XnBrT.png" alt="Project Logo" width="200" />
+  
+  [https://orchestra.dj/co2](https://orchestra.dj/co2)
 
   Indoor/outdoor gyms and parks, sports leagues for all ages.
 
 - ## The Portfolio Estates
+  <img src="https://i.imgur.com/nJ9TxbA.png" alt="Project Logo" width="200" />
+  
+  [https://orchestra.dj/co2](https://orchestra.dj/co2)
 
   A luxury hotel and apartment franchise.
 
-- ## Schizo Fleet
+- ## Schizo
+  <img src="https://i.imgur.com/UkorSr0.png" alt="Project Logo" width="200" />
+  
+  [https://orchestra.dj/co2](https://orchestra.dj/co2)
 
   Robotaxi fleet for SoCal.
 
 - ## Medicinal Labs
+  <img src="https://i.imgur.com/7i3kYVD.jpeg" alt="Project Logo" width="200" />
+  
+  [https://orchestra.dj/co2](https://orchestra.dj/co2)
 
   A consumer cannabis brand.
