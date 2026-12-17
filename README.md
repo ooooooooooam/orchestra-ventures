@@ -33,6 +33,7 @@ We are a team of Product people, focused on excellent Design and Engineering.
 # Startup Directory
 
 - ## Orchestra
+  [Orchestra](https://orchestra.dj)
 
   Autonomous DJ Software
 
@@ -58,7 +59,7 @@ We are a team of Product people, focused on excellent Design and Engineering.
 
 - ## Abstract Architecture
 
-  Concrete printed 
+  A concrete printing company. Order complex structures.
 
 - ## Hoop Robotics
 
