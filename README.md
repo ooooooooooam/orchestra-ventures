@@ -70,7 +70,15 @@ We are a team of Product people, focused on excellent Design and Engineering.
 
 - ## V0
 
-  Kitchen automation.
+  Your favorite food company. Order food via drone delivery anywhere, at anytime. Kitchen automation. Autonomous restaurants, food trucks, and snacks.
+
+  - ### HORRIBLE AWFUL DOOKIE TRASH PIZZA
+ 
+    Autonomous pizza.
+
+  - ### GET FAT DINER
+ 
+    Autonomous food.
 
 - ## Autonomous Farms
 
@@ -83,3 +91,17 @@ We are a team of Product people, focused on excellent Design and Engineering.
 - ## Carbon Dioxide
 
   Private drone fleets for restaurants.
+
+- ## Acreage Gyms
+
+- ## The Portfolio Estates
+
+  A luxury hotel and apartment franchise.
+
+- ## Schizo Fleet
+
+  Robotaxi fleet for SoCal.
+
+- ## Medicinal Labs
+
+  The consumer cannabis brand.
