@@ -29,7 +29,7 @@ My entrepreneurial spirit is immeasurably excited about Artificial Intelligence.
 
 Walt Disney had goals well beyond the amusement parks he left behind."
 
-### Join Us
+### Join us
 We are looking to partner with startup founders known for, and devoted to embedding craft into their business practices and products. We are interested in innovating at the frontier of ever-changing industries.
 
 ### TLDR;
