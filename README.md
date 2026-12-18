@@ -39,14 +39,14 @@ We are a team of Product people, focused on excellent Design and Engineering.
 # Startup Directory
 
 - ## Orchestra
-  <img src="https://i.imgur.com/GHc1zgE.png" alt="Project Logo" width="200" />
+  <img src="https://i.imgur.com/99heHBR.png" alt="Project Logo" width="200" />
 
   [https://orchestra.dj](https://orchestra.dj)
 
   Autonomous DJ Software
 
 - ## Art OS
-  <img src="https://i.imgur.com/GMMEYKj.png" alt="Project Logo" width="200" />
+  <img src="https://i.imgur.com/b3d7t32.png" alt="Project Logo" width="200" />
 
   [https://orchestra.dj/art-os](https://orchestra.dj/art-os)
   
