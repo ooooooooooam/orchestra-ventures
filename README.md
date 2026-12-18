@@ -5,6 +5,7 @@
 
 ---
 
+# Background
 
 Orchestra Ventures is an AI-native venture firm
 
@@ -35,6 +36,12 @@ We are looking to partner with startup founders known for, and devoted to embedd
 
 ### TLDR;
 We are a team of Product people, focused on excellent Design and Engineering.
+
+### Coming soon
+
+<a href="https://www.youtube.com/@orchestra-ventures">
+  <img src="https://www.pngitem.com/pimgs/m/41-412746_subscribe-our-youtube-channel-png-transparent-png.png" alt="Project Logo" width="200" />
+</a>
 
 # Startup Directory
 
