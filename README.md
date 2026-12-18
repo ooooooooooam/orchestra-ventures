@@ -50,7 +50,7 @@ We are a team of Product people, focused on excellent Design and Engineering.
 
   [https://orchestra.dj/art-os](https://orchestra.dj/art-os)
   
-  Open-source gaming for work.
+  Open-source games for work.
 
 - ## Generative Garments
   <img src="https://ov-drafts.vercel.app/logos/generative-garments.png" alt="Project Logo" width="200" />
