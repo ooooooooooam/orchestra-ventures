@@ -93,9 +93,9 @@ We are a team of Product people, focused on excellent Design and Engineering.
 
   [https://orchestra.dj/psychopath-pictures](https://orchestra.dj/psychopath-pictures)
 
-  [Learn more about Psychopath Pictures](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Psychopath-Pictures.md)
+  AI films and movie theaters.
 
-  AI films and movie theatres.
+  [Learn more about Psychopath Pictures](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Psychopath-Pictures.md)
 
 - ## Abstract Architecture
   <img src="https://ov-drafts.vercel.app/logos/abstract-architecture.png" alt="Project Logo" width="200" />
@@ -132,20 +132,6 @@ We are a team of Product people, focused on excellent Design and Engineering.
   Your favorite food company. Order food via drone delivery anywhere, at anytime. Kitchen automation. Autonomous restaurants, food trucks, and snacks.
 
   [Learn more about V0](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/V0.md)
-
-  - ### HORRIBLE AWFUL DOOKIE TRASH PIZZA
-    <img src="https://i.imgur.com/h37GQv4.jpeg" alt="Project Logo" width="200" />
-  
-    [https://orchestra.dj/dookie](https://orchestra.dj/dookie)
- 
-    Autonomous pizza.
-
-  - ### GET FAT DINER
-    <img src="https://i.imgur.com/jC7nzne.jpeg" alt="Project Logo" width="200" />
-  
-    [https://orchestra.dj/fat](https://orchestra.dj/fat)
- 
-    Autonomous food.
 
 - ## Autonomous Farms
   <img src="https://ov-drafts.vercel.app/logos/autonomous-farms.png" alt="Project Logo" width="200" />
