@@ -45,6 +45,8 @@ We are a team of Product people, focused on excellent Design and Engineering.
 
   Autonomous DJ Software
 
+  [Learn more](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Orchestra.md)
+
 - ## Art OS
   <img src="https://i.imgur.com/b3d7t32.png" alt="Project Logo" width="200" />
 
