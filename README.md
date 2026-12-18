@@ -38,7 +38,7 @@ We are a team of Product people, focused on excellent Design and Engineering.
 ### Coming soon
 
 <a href="https://www.youtube.com/@orchestra-ventures"><img src="https://www.pngitem.com/pimgs/m/41-412746_subscribe-our-youtube-channel-png-transparent-png.png" alt="Project Logo" width="200" /></a>
-<a href="https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/HQ"><img src="https://github.com/ooooooooooam/orchestra-ventures/blob/main/images/Orchestra%20Ventures%20office%20visit%20banner.png?raw=true" alt="Project Logo" width="200" /></a>
+<a href="https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/HQ"><img src="https://github.com/ooooooooooam/orchestra-ventures/blob/main/images/Orchestra%20Ventures%20Ontario%20HQ%20Banner.png?raw=true" alt="Project Logo" width="200" /></a>
 
 # Startup Directory
 
