@@ -6,7 +6,8 @@
 
 Autonomous DJ Software
 
-<a href="https://www.youtube.com/@orchestra_dj">
+
+<a href="https://www.youtube.com/@orchestra-dj">
   <img src="https://www.pngitem.com/pimgs/m/41-412746_subscribe-our-youtube-channel-png-transparent-png.png" alt="Project Logo" width="200" />
 </a>
 
