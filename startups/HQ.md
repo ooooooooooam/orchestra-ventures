@@ -1,5 +1,5 @@
 
-# Orchestra Ventures HQ
+# HQ
 
 
 <img src="https://github.com/ooooooooooam/orchestra-ventures/blob/main/images/image_563f9451.jpg?raw=true" alt="Alt text" width="600">
