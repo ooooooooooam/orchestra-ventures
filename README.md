@@ -59,7 +59,7 @@ We are a team of Product people, focused on excellent Design and Engineering.
   
   Open-source games for work.
 
-  [Learn more about Art OS](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/ArtOS.md)
+  [Learn more about Art OS](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Art-OS.md)
 
 - ## Generative Garments
   <img src="https://ov-drafts.vercel.app/logos/generative-garments.png" alt="Project Logo" width="200" />
