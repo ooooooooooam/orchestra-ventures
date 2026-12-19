@@ -83,18 +83,9 @@ We are a team of Product people, focused on excellent Design and Engineering.
   
   [https://orchestra.dj/basquiat](https://orchestra.dj/basquiat)
 
-  Electric vehicles.
+  Electric vehicles. Autonomous jetski.
 
   [Learn more about Basquiat](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Basquiat.md)
-
-- ## Abstract Architecture
-  <img src="https://ov-drafts.vercel.app/logos/abstract-architecture.png" alt="Project Logo" width="200" />
-  
-  [https://orchestra.dj/abstract-architecture](https://orchestra.dj/abstract-architecture)
-
-  A concrete printing company. Order complex structures.
-
-  [Learn more about Abstract Architecture](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Abstract-Architecture.md)
 
 - ## Psychopath Pictures
   <img src="https://ov-drafts.vercel.app/logos/psychopath-pictures.png" alt="Project Logo" width="200" />
@@ -212,3 +203,12 @@ We are a team of Product people, focused on excellent Design and Engineering.
   Automation design simulation software.
 
   [Learn more about Oasis](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Oasis.md)
+
+- ## Abstract Architecture
+  <img src="https://ov-drafts.vercel.app/logos/abstract-architecture.png" alt="Project Logo" width="200" />
+  
+  [https://orchestra.dj/abstract-architecture](https://orchestra.dj/abstract-architecture)
+
+  A concrete printing company. Order complex structures.
+
+  [Learn more about Abstract Architecture](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Abstract-Architecture.md)
