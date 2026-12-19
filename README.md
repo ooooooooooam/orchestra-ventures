@@ -51,24 +51,6 @@ We are a team of Product people, focused on excellent Design and Engineering.
 
   [Learn more about Orchestra](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Orchestra.md)
 
-- ## Art OS
-  <img src="https://i.imgur.com/b3d7t32.png" alt="Project Logo" width="200" />
-
-  [https://orchestra.dj/art-os](https://orchestra.dj/art-os)
-  
-  Open-source games for work.
-
-  [Learn more about Art OS](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Art-OS.md)
-
-- ## Generative Garments
-  <img src="https://ov-drafts.vercel.app/logos/generative-garments.png" alt="Project Logo" width="200" />
-
-  [https://orchestra.dj/generative-garments](https://orchestra.dj/generative-garments)
-
-  Vending machines that make clothes from your designs.
-
-  [Learn more about Generative Garments](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Generative-Garments.md)
-
 - ## Jurassic
   <img src="https://ov-drafts.vercel.app/logos/jurassic.png" alt="Project Logo" width="200" />
   
@@ -168,6 +150,15 @@ We are a team of Product people, focused on excellent Design and Engineering.
 
   [Learn more about The Portfolio Estates](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/The-Portfolio-Estates.md)
 
+- ## Oasis
+  <img src="https://github.com/ooooooooooam/orchestra-ventures/blob/main/images/Colorful%20Robot%20Gripper%20on%20Navy%20Tile.png?raw=true" alt="Project Logo" width="200" />
+  
+  [https://orchestra.dj/oasis](https://orchestra.dj/oasis)
+
+  Automation design simulation software.
+
+  [Learn more about Oasis](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Oasis.md)
+
 - ## Employee Robotics
   <img src="https://i.imgur.com/fl4fzBo.png" alt="Project Logo" width="200" />
   
@@ -186,11 +177,11 @@ We are a team of Product people, focused on excellent Design and Engineering.
 
   [Learn more about Hoop Robotics](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Hoop-Robotics.md)
 
-- ## Oasis
-  <img src="https://github.com/ooooooooooam/orchestra-ventures/blob/main/images/Colorful%20Robot%20Gripper%20on%20Navy%20Tile.png?raw=true" alt="Project Logo" width="200" />
-  
-  [https://orchestra.dj/oasis](https://orchestra.dj/oasis)
+- ## Generative Garments
+  <img src="https://ov-drafts.vercel.app/logos/generative-garments.png" alt="Project Logo" width="200" />
 
-  Automation design simulation software.
+  [https://orchestra.dj/generative-garments](https://orchestra.dj/generative-garments)
 
-  [Learn more about Oasis](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Oasis.md)
+  Vending machines that make clothes from your designs.
+
+  [Learn more about Generative Garments](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Generative-Garments.md)
