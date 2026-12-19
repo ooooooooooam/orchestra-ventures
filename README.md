@@ -194,21 +194,3 @@ We are a team of Product people, focused on excellent Design and Engineering.
   Automation design simulation software.
 
   [Learn more about Oasis](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Oasis.md)
-
-- ## Abstract Architecture
-  <img src="https://ov-drafts.vercel.app/logos/abstract-architecture.png" alt="Project Logo" width="200" />
-  
-  [https://orchestra.dj/abstract-architecture](https://orchestra.dj/abstract-architecture)
-
-  A concrete printing company. Order complex structures.
-
-  [Learn more about Abstract Architecture](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Abstract-Architecture.md)
-
-- ## Chakra
-  <img src="https://i.imgur.com/6prSEE4.png" alt="Project Logo" width="200" />
-  
-  [https://orchestra.dj/chakra](https://orchestra.dj/chakra)
-
-  A social media platform for writers.
-
-  [Learn more about Chakra](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Chakra.md)
