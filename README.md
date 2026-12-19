@@ -187,7 +187,7 @@ We are a team of Product people, focused on excellent Design and Engineering.
   [Learn more about Hoop Robotics](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Hoop-Robotics.md)
 
 - ## Oasis
-  <img src="https://github.com/ooooooooooam/orchestra-ventures/blob/main/images/Chrome-framed%20colorful%20robot%20gripper.png?raw=true" alt="Project Logo" width="200" />
+  <img src="https://github.com/ooooooooooam/orchestra-ventures/blob/main/images/Colorful%20Robot%20Gripper%20on%20Navy%20Tile.png?raw=true" alt="Project Logo" width="200" />
   
   [https://orchestra.dj/oasis](https://orchestra.dj/oasis)
 
