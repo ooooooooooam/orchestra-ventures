@@ -105,15 +105,6 @@ We are a team of Product people, focused on excellent Design and Engineering.
 
   [Learn more about Psychopath Pictures](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Psychopath-Pictures.md)
 
-- ## Hoop Robotics
-  <img src="https://ov-drafts.vercel.app/logos/hoop-robotics.png" alt="Project Logo" width="200" />
-  
-  [https://orchestra.dj/hoop-robotics](https://orchestra.dj/hoop-robotics)
-
-  Autonomous sports training devices.
-
-  [Learn more about Hoop Robotics](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Hoop-Robotics.md)
-
 - ## Oasis
   <img src="https://ov-drafts.vercel.app/logos/oasis.png" alt="Project Logo" width="200" />
   
@@ -212,3 +203,12 @@ We are a team of Product people, focused on excellent Design and Engineering.
   A social media platform for writers.
 
   [Learn more about Chakra](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Chakra.md)
+
+- ## Hoop Robotics
+  <img src="https://ov-drafts.vercel.app/logos/hoop-robotics.png" alt="Project Logo" width="200" />
+  
+  [https://orchestra.dj/hoop-robotics](https://orchestra.dj/hoop-robotics)
+
+  Autonomous sports training devices.
+
+  [Learn more about Hoop Robotics](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Hoop-Robotics.md)
