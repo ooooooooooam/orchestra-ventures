@@ -51,6 +51,15 @@ We are a team of Product people, focused on excellent Design and Engineering.
 
   [Learn more about Orchestra](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Orchestra.md)
 
+- ## Generative Garments
+  <img src="https://ov-drafts.vercel.app/logos/generative-garments.png" alt="Project Logo" width="200" />
+
+  [https://orchestra.dj/generative-garments](https://orchestra.dj/generative-garments)
+
+  Vending machines that make clothes from your designs.
+
+  [Learn more about Generative Garments](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Generative-Garments.md)
+
 - ## Jurassic
   <img src="https://ov-drafts.vercel.app/logos/jurassic.png" alt="Project Logo" width="200" />
   
@@ -177,11 +186,3 @@ We are a team of Product people, focused on excellent Design and Engineering.
 
   [Learn more about Hoop Robotics](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Hoop-Robotics.md)
 
-- ## Generative Garments
-  <img src="https://ov-drafts.vercel.app/logos/generative-garments.png" alt="Project Logo" width="200" />
-
-  [https://orchestra.dj/generative-garments](https://orchestra.dj/generative-garments)
-
-  Vending machines that make clothes from your designs.
-
-  [Learn more about Generative Garments](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Generative-Garments.md)
