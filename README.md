@@ -177,15 +177,6 @@ We are a team of Product people, focused on excellent Design and Engineering.
 
   [Learn more about Employee Robotics](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Employee-Robotics.md)
 
-- ## Chakra
-  <img src="https://i.imgur.com/6prSEE4.png" alt="Project Logo" width="200" />
-  
-  [https://orchestra.dj/chakra](https://orchestra.dj/chakra)
-
-  A social media platform for writers.
-
-  [Learn more about Chakra](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Chakra.md)
-
 - ## Hoop Robotics
   <img src="https://ov-drafts.vercel.app/logos/hoop-robotics.png" alt="Project Logo" width="200" />
   
@@ -212,3 +203,12 @@ We are a team of Product people, focused on excellent Design and Engineering.
   A concrete printing company. Order complex structures.
 
   [Learn more about Abstract Architecture](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Abstract-Architecture.md)
+
+- ## Chakra
+  <img src="https://i.imgur.com/6prSEE4.png" alt="Project Logo" width="200" />
+  
+  [https://orchestra.dj/chakra](https://orchestra.dj/chakra)
+
+  A social media platform for writers.
+
+  [Learn more about Chakra](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Chakra.md)
