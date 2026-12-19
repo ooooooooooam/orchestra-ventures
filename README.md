@@ -105,15 +105,6 @@ We are a team of Product people, focused on excellent Design and Engineering.
 
   [Learn more about Psychopath Pictures](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Psychopath-Pictures.md)
 
-- ## Oasis
-  <img src="https://ov-drafts.vercel.app/logos/oasis.png" alt="Project Logo" width="200" />
-  
-  [https://orchestra.dj/oasis](https://orchestra.dj/oasis)
-
-  Automation design simulation software.
-
-  [Learn more about Oasis](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Oasis.md)
-
 - ## V0
   <img src="https://ov-drafts.vercel.app/logos/v0.png" alt="Project Logo" width="200" />
   
@@ -212,3 +203,12 @@ We are a team of Product people, focused on excellent Design and Engineering.
   Autonomous sports training devices.
 
   [Learn more about Hoop Robotics](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Hoop-Robotics.md)
+
+- ## Oasis
+  <img src="https://ov-drafts.vercel.app/logos/oasis.png" alt="Project Logo" width="200" />
+  
+  [https://orchestra.dj/oasis](https://orchestra.dj/oasis)
+
+  Automation design simulation software.
+
+  [Learn more about Oasis](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Oasis.md)
