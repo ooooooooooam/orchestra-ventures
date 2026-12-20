@@ -52,7 +52,7 @@ We are a team of Product people, focused on excellent Design and Engineering.
   [Learn more about Orchestra](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Orchestra.md)
 
 - ## Generative Garments
-  <img src="https://ov-drafts.vercel.app/logos/generative-garments.png" alt="Project Logo" width="200" />
+  <img src="https://github.com/ooooooooooam/orchestra-ventures/blob/main/images/Generative%20Garments%20Denim%20Embroidered%20Patch.png?raw=true" alt="Project Logo" width="200" />
 
   [https://orchestra.dj/generative-garments](https://orchestra.dj/generative-garments)
 
