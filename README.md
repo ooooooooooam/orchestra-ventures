@@ -191,6 +191,6 @@ We are a team of Product people, focused on excellent Design and Engineering.
 
   [https://orchestra.dj/chakra](https://orchestra.dj/chakra)
 
-  A social media platform for writers.
+  A social media platform for writing.
 
   [Learn more about Chakra](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Chakra.md)
