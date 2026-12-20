@@ -169,7 +169,7 @@ We are a team of Product people, focused on excellent Design and Engineering.
   [Learn more about Oasis](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Oasis.md)
 
 - ## Employee Robotics
-  <img src="https://i.imgur.com/fl4fzBo.png" alt="Project Logo" width="200" />
+  <img src="https://raw.githubusercontent.com/ooooooooooam/orchestra-ventures/420aee8d3e6f0426ec5b4b752d98d64a0049a2b9/images/Employee%20robot%20logo%20on%20white.png" alt="Project Logo" width="200" />
   
   [https://orchestra.dj/employee](https://orchestra.dj/employee)
 
