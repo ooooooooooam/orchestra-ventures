@@ -47,7 +47,7 @@ We are a team of Product people, focused on excellent Design and Engineering.
 
   [https://orchestra.dj](https://orchestra.dj)
 
-  Autonomous DJ Software
+  An autonomous DJ board that will work from your ideas.
 
   [Learn more about Orchestra](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Orchestra.md)
 
