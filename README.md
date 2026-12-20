@@ -178,7 +178,7 @@ We are a team of Product people, focused on excellent Design and Engineering.
   [Learn more about Employee Robotics](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Employee-Robotics.md)
 
 - ## Hoop Robotics
-  <img src="https://ov-drafts.vercel.app/logos/hoop-robotics.png" alt="Project Logo" width="200" />
+  <img src="https://raw.githubusercontent.com/ooooooooooam/orchestra-ventures/9137fe31b352190696ee708cc12226f274121613/images/Hoop%20Robotics%20Basketball%20Machine%20Logos.png" alt="Project Logo" width="200" />
   
   [https://orchestra.dj/hoop-robotics](https://orchestra.dj/hoop-robotics)
 
