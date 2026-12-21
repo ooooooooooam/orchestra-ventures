@@ -7,8 +7,6 @@
 
 Orchestra Ventures is an AI-native venture firm
 
-[Learn more about startups](https://github.com/ooooooooooam/startup-resources)
-
 ### Thesis
 In a world where one person has various interests and unlimited agency, via (agents)...
 
@@ -178,12 +176,3 @@ We are a team of Product people, focused on excellent Design and Engineering.
   Autonomous sports training devices.
 
   [Learn more about Hoop Robotics](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Hoop-Robotics.md)
-
-- ## Chakra
-  <img src="https://i.imgur.com/6prSEE4.png" alt="Project Logo" width="200" />
-
-  [https://orchestra.dj/chakra](https://orchestra.dj/chakra)
-
-  A social media platform for writing.
-
-  [Learn more about Chakra](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Chakra.md)
