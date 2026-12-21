@@ -7,6 +7,8 @@
 
 Orchestra Ventures is an AI-native venture firm
 
+[Learn more about startups](https://github.com/ooooooooooam/startup-resources)
+
 ### Thesis
 In a world where one person has various interests and unlimited agency, via (agents)...
 
