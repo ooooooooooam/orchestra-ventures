@@ -11,7 +11,7 @@ It's available now for free at [https://orchestra.dj](https://orchestra.dj)
 
 
 ### What we're building
-But we're really excited about building an autonomous DJ board, that works from your ideas
+We're really excited about building an autonomous DJ board, that works from your ideas
 
 <img width="200"  alt="CBC07472-CAD4-4A8C-9519-D89A34CDAD1E" src="https://github.com/user-attachments/assets/53ce1dbb-9889-4db9-8c3c-b04f88c38a1c" />
 
