@@ -15,7 +15,6 @@ This was the AirBnb team in its early days
 
 Coming soon to Ontario, California
 
----
 
 ## We'll go big
 <img width="300"  alt="02CCF969-8AF3-4FA1-99D8-79F43CC91F99" src="https://github.com/user-attachments/assets/ebb2a0f0-ef5f-4053-8b6d-4decfd501a1b" /> <img width="500"  src="https://github.com/ooooooooooam/orchestra-ventures/blob/main/images/image_a17671a2.jpg?raw=true" alt="Alt text" width="600">
@@ -23,7 +22,10 @@ Coming soon to Ontario, California
 We are working towards affording land and hope to build out a massive HQ
 
 
----
+## Come change the future at Orchestra, bring a team
+
+<img width="240"  alt="IMG_2640" src="https://github.com/user-attachments/assets/b5d8fe21-d748-4cb8-9024-32b2c0b98927" />
+<img width="240" alt="IMG_2639" src="https://github.com/user-attachments/assets/c88497df-e3be-41c9-9f24-cb784975cbf3" />
 
 ## Orchestra Ventures is the bring ideas to life company
 
