@@ -13,7 +13,7 @@ But we're really excited about building an autonomous DJ board, that works from 
 
 <img width="200"  alt="CBC07472-CAD4-4A8C-9519-D89A34CDAD1E" src="https://github.com/user-attachments/assets/53ce1dbb-9889-4db9-8c3c-b04f88c38a1c" />
 
-Imagine it's Christmas morning and you opened a box of a DJ board that moves on it's own, performs on its own, syncs with our software, and allows you to make any audio creation you can imagine
+Imagine it's Christmas morning and you just opened this box containing a DJ board that moves on it's own, performs on its own, syncs seamlessly with our software, and allows you to make any audio creation you can imagine
 
 
 ### First pitch video in 2023
