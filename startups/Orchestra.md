@@ -5,7 +5,7 @@
 ### What we've launched
 We have some amazing chat-based DJ software.
 
-It's available now for free at [https://orchestra.dj](https://orchestra.dj)
+It's available now for free at [https://orchestra.dj/software](https://orchestra.dj/software)
 
 <img width="600"  alt="Screenshot 2026-12-21 8 27 00 PM" src="https://github.com/user-attachments/assets/b104dbad-4350-4876-ac8b-b556f45a9670" />
 
