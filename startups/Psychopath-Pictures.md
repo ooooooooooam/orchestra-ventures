@@ -11,6 +11,9 @@ We hope to tell captivating stories through our films across all genres.
 
 
 ## We also are working on selling a projector for your home
+The operating system will be called Art OS and it will be amazing.
+
+<img width="200" alt="60F940D5-F21D-4C2F-8CD4-4918483D0FB3" src="https://i.imgur.com/GMMEYKj.png" />
 
 ## We want to release games too
 
