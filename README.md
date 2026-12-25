@@ -83,7 +83,7 @@ We are a team of Product people, focused on excellent Design and Engineering.
 
   [https://orchestra.dj/psychopath-pictures](https://orchestra.dj/psychopath-pictures)
 
-  Film studio.
+  AI-native film studio.
 
   [Learn more about Psychopath Pictures](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Psychopath-Pictures.md)
 
@@ -92,7 +92,7 @@ We are a team of Product people, focused on excellent Design and Engineering.
   
   [https://orchestra.dj/v0](https://orchestra.dj/v0)
 
-  Your favorite food company. Order food via drone delivery anywhere, at anytime. Kitchen automation. Autonomous restaurants, food trucks, and snacks.
+  Order food via drone delivery anywhere, at anytime. Autonomous restaurants, food trucks, and snacks.
 
   [Learn more about V0](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/V0.md)
 
