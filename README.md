@@ -141,15 +141,6 @@ We are a team of Product people, focused on excellent Design and Engineering.
 
   [Learn more about SCHIZO](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Schizo.md)
 
-- ## Medicinal Labs
-  <img src="https://i.imgur.com/7i3kYVD.jpeg" alt="Project Logo" width="200" />
-  
-  [https://orchestra.dj/medicinal-labs](https://orchestra.dj/medicinal-labs)
-
-  A consumer cannabis brand.
-
-  [Learn more about Medicinal Labs](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Medicinal-Labs.md)
-
 - ## The Portfolio Estates
   <img src="https://i.imgur.com/nJ9TxbA.png" alt="Project Logo" width="200" />
   
@@ -176,3 +167,22 @@ We are a team of Product people, focused on excellent Design and Engineering.
   Autonomous sports training devices.
 
   [Learn more about Hoop Robotics](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Hoop-Robotics.md)
+
+- ## Medicinal Labs
+  <img src="https://i.imgur.com/7i3kYVD.jpeg" alt="Project Logo" width="200" />
+  
+  [https://orchestra.dj/medicinal-labs](https://orchestra.dj/medicinal-labs)
+
+  A consumer cannabis brand.
+
+  [Learn more about Medicinal Labs](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Medicinal-Labs.md)
+
+
+  - ## Chakra
+  <img src="https://i.imgur.com/6prSEE4.png" alt="Project Logo" width="200" />
+  
+  [https://orchestra.dj/chakra](https://orchestra.dj/chakra)
+
+  A social media platform for writing.
+
+  [Learn more about Chakra](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Chakra.md)
