@@ -14,3 +14,10 @@ We are building the future of autonomous vehicles
 Autonomous jetskis
 
 Eventually we will make a car
+
+
+
+<img width="200" alt="IMG_2973" src="https://github.com/user-attachments/assets/da345f07-d914-4011-b783-55e2e936f7f2" />
+<img width="200" alt="IMG_2975" src="https://github.com/user-attachments/assets/a8329bc8-2744-4f0a-8881-e08f07e950ea" />
+<img width="200" alt="IMG_2976" src="https://github.com/user-attachments/assets/7cd33b15-bdfc-412b-b6e7-4c26484994a4" />
+<img width="200" alt="IMG_2977" src="https://github.com/user-attachments/assets/50e5d3ed-5b38-4e63-ac86-39fe3fde3231" />
