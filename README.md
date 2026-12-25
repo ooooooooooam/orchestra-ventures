@@ -83,7 +83,7 @@ We are a team of Product people, focused on excellent Design and Engineering.
 
   [https://orchestra.dj/psychopath-pictures](https://orchestra.dj/psychopath-pictures)
 
-  AI film studio.
+  Film studio.
 
   [Learn more about Psychopath Pictures](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Psychopath-Pictures.md)
 
