@@ -7,8 +7,6 @@
 <img width="200"  alt="29292BF1-7B7C-4561-94AC-65F3BCA4AA7A" src="https://github.com/user-attachments/assets/1d5a6ead-b113-4b01-9529-ee1c8c9cab59" />
 <img width="200" alt="7FCFD927-3E0A-412B-9F08-CEC558C2F8A4" src="https://github.com/user-attachments/assets/bde73970-0a7b-4430-94ca-71cf9d6e0d73" />
 
-Right now we're focused on reliably sourcing durable batteries
-
 We are building the future of autonomous vehicles
 
 Autonomous jetskis
