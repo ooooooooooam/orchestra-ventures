@@ -5,41 +5,6 @@
 
 ---
 
-Orchestra Ventures is an AI-native venture firm
-
-### Thesis
-In a world where one person has various interests and unlimited agency, via (agents)...
-
-Are we to expect that the driven individual is to own and run multiple businesses? When businesses can operate mostly autonomously, via custom automation?
-
-There are things that should exist. And in our capitalistic society, through a profitable business, is usually the most promising way to realize societal outcomes. 
-
-We are doubling down on our belief in mission-driven startups and teams. And honing in on our excitement about technology, leveraging today's frontier AI to rapidly expedite the execution of company building.
-
-### Founder, Christopher Horton
-"In only the last few days, I've realized that Orchestra Ventures is my ultimate painting (Think Picasso, Da vinci, Van Gogh)
-
-As if there's an art to building succesful companies, think (Paul Graham and Steve Jobs)
-
-We hope to attract and empower this artisanal breed of entrepreneurs. The distance between today and "AGI" is a network of excellent entrepreneurs.
-
-To bring to life the world I imagine is possible, I'm building Orchestra Ventures.
-
-My entrepreneurial spirit is immeasurably excited about Artificial Intelligence.
-
-Walt Disney had goals well beyond the amusement parks he left behind."
-
-### Join us
-We are looking to partner with startup founders known for, and devoted to embedding craft into their business practices and products. We are interested in innovating at the frontier of ever-changing industries.
-
-### TLDR;
-We are a team of Product people, focused on excellent Design and Engineering.
-
-### Coming soon
-
-<a href="https://www.youtube.com/@orchestra-ventures"><img src="https://www.pngitem.com/pimgs/m/41-412746_subscribe-our-youtube-channel-png-transparent-png.png" alt="Project Logo" width="200" /></a>
-<a href="https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/HQ.md"><img src="https://github.com/ooooooooooam/orchestra-ventures/blob/main/images/Orchestra%20Ventures%20Ontario%20HQ%20Banner.png?raw=true" alt="Project Logo" width="200" /></a>
-
 # Startup Directory
 
 - ## Orchestra
