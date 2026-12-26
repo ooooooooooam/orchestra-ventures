@@ -42,7 +42,9 @@
   [Learn more about Basquiat](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Basquiat.md)
 
 - ## Psychopath Pictures
-  <img src="https://ov-drafts.vercel.app/logos/psychopath-pictures.png" alt="Project Logo" width="200" />
+
+  <img width="200" alt="Centered Tunnel Silhouettes with Typography" src="https://github.com/user-attachments/assets/72edc77a-5703-496a-a254-99f3f4b10a3c" />
+
 
   [https://orchestra.dj/psychopath-pictures](https://orchestra.dj/psychopath-pictures)
 
