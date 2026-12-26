@@ -139,13 +139,3 @@
   A consumer cannabis brand.
 
   [Learn more about Medicinal Labs](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Medicinal-Labs.md)
-
-
-  - ## Chakra
-  <img src="https://i.imgur.com/6prSEE4.png" alt="Project Logo" width="200" />
-  
-  [https://orchestra.dj/chakra](https://orchestra.dj/chakra)
-
-  A social media platform for writing.
-
-  [Learn more about Chakra](https://github.com/ooooooooooam/orchestra-ventures/blob/main/startups/Chakra.md)
