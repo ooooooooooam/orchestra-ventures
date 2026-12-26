@@ -5,8 +5,6 @@
 
 ---
 
-# Startup Directory
-
 - ## Orchestra
   <img src="https://i.imgur.com/99heHBR.png" alt="Project Logo" width="200" />
 
